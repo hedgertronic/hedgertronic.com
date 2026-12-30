@@ -13,8 +13,8 @@
     "description": "Python client for the WHOOP API v2 with OAuth2 support.",
     "url": "https://github.com/hedgertronic/whoop",
     "language": "Python",
-    "stars": 101,
-    "forks": 10
+    "stars": 100,
+    "forks": 11
   },
   {
     "title": "oura-ring",
